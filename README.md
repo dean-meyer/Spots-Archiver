@@ -85,7 +85,7 @@ archive/
 ```
 
 ---
-## Features
+## What This Does:
 - **Downloads everything** — Videos, PDFs, images, or any other file hosted on the page are downloaded
 - **Organised by section** — Files are grouped into folders the same as they were on the spots page
 - **Recursive crawl** — Follows all internal links within the page directory
