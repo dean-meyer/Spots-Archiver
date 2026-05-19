@@ -9,7 +9,7 @@ linked on each page — videos, PDFs, images, documents — no configuration nee
 - Python 3.8+
 - Requests library
 - Beautifulsoup4 library
-- Or just `pip install -r requirements.txt`
+- If you want you can just install the required packages with `pip install -r requirements.txt` if you've downloaded the file
 ---
 
 ## Quick Start
